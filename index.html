@@ -1,0 +1,1231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Part-II Reasoning Ability - Complete Guide</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+
+        .nav-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+            background: #f8f9fa;
+            flex-wrap: wrap;
+        }
+
+        .nav-btn {
+            padding: 12px 25px;
+            background: #f093fb;
+            color: white;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 1em;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .nav-btn:hover {
+            background: #f5576c;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+        }
+
+        .nav-btn.active {
+            background: #f5576c;
+            transform: scale(1.05);
+        }
+
+        .content-section {
+            display: none;
+            padding: 40px;
+        }
+
+        .content-section.active {
+            display: block;
+        }
+
+        .topic-section {
+            margin-bottom: 40px;
+            border: 2px solid #e0e0e0;
+            border-radius: 15px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .topic-section:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .topic-header {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            padding: 20px;
+            font-size: 1.5em;
+            font-weight: bold;
+        }
+
+        .topic-content {
+            padding: 25px;
+            background: #f8f9fa;
+        }
+
+        .topic-content h3 {
+            color: #f5576c;
+            margin: 20px 0 10px 0;
+            font-size: 1.3em;
+        }
+
+        .topic-content h4 {
+            color: #f093fb;
+            margin: 15px 0 8px 0;
+            font-size: 1.1em;
+        }
+
+        .example-box {
+            background: #fff3cd;
+            border-left: 5px solid #ffc107;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+
+        .solution-box {
+            background: #d4edda;
+            border-left: 5px solid #28a745;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 5px;
+        }
+
+        .tips-box {
+            background: #d1ecf1;
+            border-left: 5px solid #17a2b8;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+
+        .formula-box {
+            background: #e7e7ff;
+            border-left: 5px solid #6c63ff;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 5px;
+            font-family: 'Courier New', monospace;
+        }
+
+        .highlight {
+            background: #fff3cd;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-weight: bold;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        table th {
+            background: #f093fb;
+            color: white;
+            padding: 15px;
+            text-align: left;
+            font-weight: bold;
+        }
+
+        table td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        table tr:hover {
+            background: #f0f0f0;
+        }
+
+        .mcq-container {
+            padding: 30px;
+        }
+
+        .topic-separator {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            padding: 15px;
+            margin: 30px 0 20px 0;
+            border-radius: 10px;
+            text-align: center;
+            font-size: 1.3em;
+            font-weight: bold;
+        }
+
+        .mcq-question {
+            background: white;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .mcq-question:hover {
+            border-color: #f093fb;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .question-number {
+            background: #f093fb;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+            display: inline-block;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+
+        .question-text {
+            font-size: 1.1em;
+            color: #333;
+            margin-bottom: 15px;
+            font-weight: 500;
+        }
+
+        .options {
+            margin-left: 10px;
+        }
+
+        .option {
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .option:hover {
+            background: #f0f0f0;
+        }
+
+        .answer-section {
+            background: #d4edda;
+            border: 2px solid #28a745;
+            border-radius: 10px;
+            padding: 30px;
+            margin-top: 30px;
+        }
+
+        .answer-section h2 {
+            color: #155724;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .answers-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+            gap: 12px;
+        }
+
+        .answer-item {
+            background: white;
+            padding: 10px;
+            border-radius: 8px;
+            text-align: center;
+            font-weight: bold;
+            border: 2px solid #28a745;
+            font-size: 0.9em;
+        }
+
+        .print-btn {
+            background: #f093fb;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.1em;
+            border-radius: 30px;
+            cursor: pointer;
+            margin: 20px auto;
+            display: block;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+        }
+
+        .print-btn:hover {
+            background: #f5576c;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+        }
+
+        ul {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        @media print {
+            .nav-buttons, .print-btn {
+                display: none;
+            }
+            .content-section {
+                display: block !important;
+                page-break-after: always;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 1.5em;
+            }
+            .nav-buttons {
+                flex-direction: column;
+            }
+            .answers-grid {
+                grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🧠 PART-II: REASONING ABILITY</h1>
+            <!-- <p>Complete Study Material + 120 Practice MCQs</p> -->
+            <p><strong>Target: 12-13/15 marks | Total Questions: 15</strong></p>
+        </div>
+
+        <div class="nav-buttons">
+            <button class="nav-btn active" onclick="showSection('content', this)">📖 Study Content (All 12 Topics)</button>
+            <!-- <button class="nav-btn" onclick="showSection('mcq', this)">❓ Practice MCQs (120 Questions)</button> -->
+            <!-- <button class="nav-btn" onclick="showSection('answers', this)">✅ Answer Key</button> -->
+        </div>
+
+        <!-- STUDY CONTENT SECTION -->
+        <div id="content" class="content-section active">
+            
+            <!-- TOPIC 1: BLOOD RELATIONS -->
+            <div class="topic-section">
+                <div class="topic-header">TOPIC 1: BLOOD RELATIONS (10 MCQs)</div>
+                <div class="topic-content">
+                    <h3>📚 Concept & Important Terms:</h3>
+                    
+                    <h4>Basic Family Relationships:</h4>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>English Term</th>
+                                <th>Hindi Term</th>
+                                <th>Relation</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td><strong>Father</strong></td><td>पिता</td><td>Male parent</td></tr>
+                            <tr><td><strong>Mother</strong></td><td>माता</td><td>Female parent</td></tr>
+                            <tr><td><strong>Brother</strong></td><td>भाई</td><td>Parents' son</td></tr>
+                            <tr><td><strong>Sister</strong></td><td>बहन</td><td>Parents' daughter</td></tr>
+                            <tr><td><strong>Son</strong></td><td>बेटा</td><td>Male child</td></tr>
+                            <tr><td><strong>Daughter</strong></td><td>बेटी</td><td>Female child</td></tr>
+                            <tr><td><strong>Uncle</strong></td><td>चाचा/मामा</td><td>Parent's brother</td></tr>
+                            <tr><td><strong>Aunt</strong></td><td>चाची/मौसी</td><td>Parent's sister</td></tr>
+                            <tr><td><strong>Nephew</strong></td><td>भतीजा/भांजा</td><td>Sibling's son</td></tr>
+                            <tr><td><strong>Niece</strong></td><td>भतीजी/भांजी</td><td>Sibling's daughter</td></tr>
+                            <tr><td><strong>Grandfather</strong></td><td>दादा/नाना</td><td>Parent's father</td></tr>
+                            <tr><td><strong>Grandmother</strong></td><td>दादी/नानी</td><td>Parent's mother</td></tr>
+                            <tr><td><strong>Grandson</strong></td><td>पोता/नाती</td><td>Child's son</td></tr>
+                            <tr><td><strong>Granddaughter</strong></td><td>पोती/नातिन</td><td>Child's daughter</td></tr>
+                            <tr><td><strong>Cousin</strong></td><td>चचेरा/ममेरा भाई</td><td>Uncle/Aunt's child</td></tr>
+                            <tr><td><strong>Father-in-law</strong></td><td>ससुर</td><td>Spouse's father</td></tr>
+                            <tr><td><strong>Mother-in-law</strong></td><td>सास</td><td>Spouse's mother</td></tr>
+                            <tr><td><strong>Brother-in-law</strong></td><td>साला/देवर</td><td>Spouse's brother</td></tr>
+                            <tr><td><strong>Sister-in-law</strong></td><td>साली/ननद</td><td>Spouse's sister</td></tr>
+                        </tbody>
+                    </table>
+
+                    <h4>Important Terms & Formulas:</h4>
+                    <div class="formula-box">
+                        <strong>🔑 Key Rules:</strong><br>
+                        1. <strong>Only son/daughter</strong> = No other siblings<br>
+                        2. <strong>Father's/Mother's son</strong> = Brother<br>
+                        3. <strong>Father's/Mother's daughter</strong> = Sister<br>
+                        4. <strong>Grandfather's only son</strong> = Father<br>
+                        5. <strong>Brother's wife</strong> = Sister-in-law (Bhabhi)<br>
+                        6. <strong>Sister's husband</strong> = Brother-in-law (Jija)<br>
+                        7. <strong>Husband's/Wife's brother</strong> = Brother-in-law
+                    </div>
+
+                    <div class="example-box">
+                        <strong>Example 1:</strong> Pointing to a man, Sita says, "He is the son of my father's only son." How is the man related to Sita?
+                    </div>
+                    <div class="solution-box">
+                        <strong>Solution:</strong><br>
+                        Step 1: My father's only son = My brother (or I, if male)<br>
+                        Step 2: Since Sita is female, father's only son = Sita herself doesn't have a brother<br>
+                        Step 3: So "father's only son" = Sita (if she's the only child)<br>
+                        Or more likely: Father's son = Brother<br>
+                        Step 4: Brother's son = Nephew<br>
+                        <strong>Answer: Nephew (भतीजा)</strong>
+                    </div>
+
+                    <div class="example-box">
+                        <strong>Example 2:</strong> A is B's sister. C is B's mother. D is C's father. E is D's mother. How is A related to D?
+                    </div>
+                    <div class="solution-box">
+                        <strong>Solution:</strong><br>
+                        Draw family tree:<br>
+                        E (grandmother) → D (grandfather) → C (mother) → A, B (siblings)<br>
+                        A is D's granddaughter<br>
+                        <strong>Answer: Granddaughter (पोती)</strong>
+                    </div>
+
+                    <div class="tips-box">
+                        <strong>💡 Solving Tips:</strong><br>
+                        1. <strong>Always draw a family tree</strong> - Visual representation helps<br>
+                        2. <strong>Use symbols:</strong> Male = △ or +, Female = ○ or −<br>
+                        3. <strong>Start from reference person</strong> - Usually "my" or "I"<br>
+                        4. <strong>Work step by step</strong> - Don't jump to conclusions<br>
+                        5. <strong>Watch for "only"</strong> - "Only son" means no other male siblings<br>
+                        6. <strong>Gender matters</strong> - Uncle/Aunt, Nephew/Niece depend on gender
+                    </div>
+                </div>
+            </div>
+
+            <!-- TOPIC 2: CODING-DECODING -->
+            <div class="topic-section">
+                <div class="topic-header">TOPIC 2: CODING-DECODING (10 MCQs)</div>
+                <div class="topic-content">
+                    <h3>📚 Concept & Types:</h3>
+
+                    <h4>Type 1: Letter Shift Coding</h4>
+                    <p>Each letter shifts by a fixed number of positions in the alphabet.</p>
+                    
+                    <div class="formula-box">
+                        <strong>Alphabet Position Values:</strong><br>
+                        A=1, B=2, C=3, D=4, E=5, F=6, G=7, H=8, I=9, J=10<br>
+                        K=11, L=12, M=13, N=14, O=15, P=16, Q=17, R=18, S=19, T=20<br>
+                        U=21, V=22, W=23, X=24, Y=25, Z=26
+                    </div>
+
+                    <div class="example-box">
+                        <strong>Example 1:</strong> If CAT is coded as DBU, how will DOG be coded?
+                    </div>
+                    <div class="solution-box">
+                        <strong>Solution:</strong><br>
+                        C (+1) = D<br>
+                        A (+1) = B<br>
+                        T (+1) = U<br>
+                        Pattern: Each letter +1<br><br>
+                        Apply to DOG:<br>
+                        D (+1) = E<br>
+                        O (+1) = P<br>
+                        G (+1) = H<br>
+                        <strong>Answer: EPH</strong>
+                    </div>
+
+                    <h4>Type 2: Reverse Alphabet Coding</h4>
+                    <p>Each letter ko uska opposite letter se replace karte hain.</p>
+                    
+                    <div class="formula-box">
+                        <strong>Reverse Alphabet Pairs:</strong><br>
+                        A↔Z, B↔Y, C↔X, D↔W, E↔V, F↔U, G↔T, H↔S, I↔R, J↔Q, K↔P, L↔O, M↔N
+                    </div>
+
+                    <div class="example-box">
+                        <strong>Example 2:</strong> If BOOK is coded as YLLP, how will PEN be coded?
+                    </div>
+                    <div class="solution-box">
+                        <strong>Solution:</strong><br>
+                        B ↔ Y (reverse alphabet)<br>
+                        O ↔ L<br>
+                        O ↔ L<br>
+                        K ↔ P<br><br>
+                        Apply to PEN:<br>
+                        P ↔ K<br>
+                        E ↔ V<br>
+                        N ↔ M<br>
+                        <strong>Answer: KVM</strong>
+                    </div>
+
+                    <h4>Type 3: Number Coding</h4>
+                    <div class="example-box">
+                        <strong>Example 3:</strong> If A=1, B=2, C=3... Z=26, then what is the code for "CAT"?
+                    </div>
+                    <div class="solution-box">
+                        <strong>Solution:</strong><br>
+                        C = 3<br>
+                        A = 1<br>
+                        T = 20<br>
+                        Sum = 3+1+20 = 24<br>
+                        <strong>Answer: 24 (if sum asked) or 3-1-20 (if code asked)</strong>
+                    </div>
+
+                    <h4>Type 4: Pattern-based Coding</h4>
+                    <div class="example-box">
+                        <strong>Example 4:</strong> If GREAT is coded as TARGE, how will SMALL be coded?
+                    </div>
+                    <div class="solution-box">
+                        <strong>Solution:</strong><br>
+                        GREAT → TARGE (reverse order)<br>
+                        SMALL → LLAMS<br>
+                        <strong>Answer: LLAMS</strong>
+                    </div>
+
+                    <div class="tips-box">
+                        <strong>💡 Solving Tips:</strong><br>
+                        1. <strong>Identify pattern first</strong> - Shift, reverse, position, mixed<br>
+                        2. <strong>Check multiple letters</strong> - Verify pattern with 2-3 letters<br>
+                        3. <strong>Use alphabet chart</strong> - Keep A-Z with numbers handy<br>
+                        4. <strong>Watch for +/- patterns</strong> - Sometimes alternating shifts<br>
+                        5. <strong>Common patterns:</strong> +1, -1, reverse, position sum
+                    </div>
+                </div>
+            </div>
+
+            <!-- TOPIC 3: NUMBER & LETTER SERIES -->
+            <div class="topic-section">
+                <div class="topic-header">TOPIC 3: SEQUENCES AND SERIES (12 MCQs)</div>
+                <div class="topic-content">
+                    <h3>📚 Concept & Patterns:</h3>
+
+                    <h4>A) Number Series Patterns:</h4>
+
+                    <h4>Pattern 1: Arithmetic Series (Addition/Subtraction)</h4>
+                    <div class="example-box">
+                        <strong>Example:</strong> 2, 5, 8, 11, 14, ?
+                    </div>
+                    <div class="solution-box">
+                        <strong>Solution:</strong><br>
+                        Difference = +3 each time<br>
+                        14 + 3 = 17<br>
+                        <strong>Answer: 17</strong>
+                    </div>
+
+                    <h4>Pattern 2: Geometric Series (Multiplication/Division)</h4>
+                    <div class="example-box">
+                        <strong>Example:</strong> 2, 6, 18, 54, ?
+                    </div>
+                    <div class="solution-box">
+                        <strong>Solution:</strong><br>
+                        Each number × 3<br>
+                        54 × 3 = 162<br>
+                        <strong>Answer: 162</strong>
+                    </div>
+
+                    <h4>Pattern 3: Square Series</h4>
+                    <div class="formula-box">
+                        <strong>Perfect Squares:</strong><br>
+                        1²=1, 2²=4, 3²=9, 4²=16, 5²=25, 6²=36, 7²=49, 8²=64, 9²=81, 10²=100<br>
+                        11²=121, 12²=144, 13²=169, 14²=196, 15²=225, 16²=256, 17²=289, 18²=324, 19²=361, 20²=400
+                    </div>
+                    <div class="example-box">
+                        <strong>Example:</strong> 1, 4, 9, 16, 25, ?
+                    </div>
+                    <div class="solution-box">
+                        <strong>Solution:</strong><br>
+                        1², 2², 3², 4², 5², 6²<br>
+                        <strong>Answer: 36</strong>
+                    </div>
+
+                    <h4>Pattern 4: Cube Series</h4>
+                    <div class="formula-box">
+                        <strong>Perfect Cubes:</strong><br>
+                        1³=1, 2³=8, 3³=27, 4³=64, 5³=125, 6³=216, 7³=343, 8³=512, 9³=729, 10³=1000
+                    </div>
+
+                    <h4>Pattern 5: Prime Number Series</h4>
+                    <div class="formula-box">
+                        <strong>Prime Numbers (up to 100):</strong><br>
+                        2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97
+                    </div>
+
+                    <h4>Pattern 6: Mixed/Alternating Series</h4>
+                    <div class="example-box">
+                        <strong>Example:</strong> 2, 5, 9, 14, 20, ?
+                    </div>
+                    <div class="solution-box">
+                        <strong>Solution:</strong><br>
+                        +3, +4, +5, +6, +7<br>
+                        20 + 7 = 27<br>
+                        <strong>Answer: 27</strong>
+                    </div>
+
+                    <h4>B) Letter Series Patterns:</h4>
+
+                    <div class="example-box">
+                        <strong>Example 1:</strong> A, C, E, G, ?
+                    </div>
+                    <div class="solution-box">
+                        <strong>Solution:</strong><br>
+                        Skip 1 letter each time (gap of 2)<br>
+                        G (+2) = I<br>
+                        <strong>Answer: I</strong>
+                    </div>
+
+                    <div class="example-box">
+                        <strong>Example 2:</strong> Z, Y, X, W, ?
+                    </div>
+                    <div class="solution-box">
+                        <strong>Solution:</strong><br>
+                        Reverse order, -1 each<br>
+                        <strong>Answer: V</strong>
+                    </div>
+
+                    <div class="tips-box">
+                        <strong>💡 Solving Tips:</strong><br>
+                        1. <strong>Find the difference</strong> between consecutive terms<br>
+                        2. <strong>Check if difference is constant</strong> or changing<br>
+                        3. <strong>Try squares, cubes, primes</strong> if no clear pattern<br>
+                        4. <strong>For letters:</strong> Convert to numbers (A=1, B=2...)<br>
+                        5. <strong>Look for alternating patterns</strong> - Two series mixed together
+                    </div>
+                </div>
+            </div>
+
+            <!-- TOPIC 4: DIRECTION TEST -->
+            <div class="topic-section">
+                <div class="topic-header">TOPIC 4: DIRECTION TEST (10 MCQs)</div>
+                <div class="topic-content">
+                    <h3>📚 Concept & Important Terms:</h3>
+
+                    <h4>Basic Directions:</h4>
+                    <div class="formula-box">
+                        <strong>4 Main Directions:</strong> North, South, East, West<br>
+                        <strong>4 Sub-Directions:</strong> North-East, North-West, South-East, South-West<br><br>
+                        <pre>
+                NW      N      NE
+                  \     |     /
+                   \    |    /
+            W ---------|--------- E
+                   /    |    \
+                  /     |     \
+                SW      S      SE
+                        </pre>
+                    </div>
+
+                    <h4>Turn Rules:</h4>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Current Direction</th>
+                                <th>Right Turn (90°)</th>
+                                <th>Left Turn (90°)</th>
+                                <th>Opposite (180°)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td><strong>North</strong></td><td>East</td><td>West</td><td>South</td></tr>
+                            <tr><td><strong>South</strong></td><td>West</td><td>East</td><td>North</td></tr>
+                            <tr><td><strong>East</strong></td><td>South</td><td>North</td><td>West</td></tr>
+                            <tr><td><strong>West</strong></td><td>North</td><td>South</td><td>East</td></tr>
+                        </tbody>
+                    </table>
+
+                    <div class="formula-box">
+                        <strong>Important Formulas:</strong><br>
+                        1. <strong>Pythagoras Theorem:</strong> Distance = √(x² + y²)<br>
+                        2. <strong>Right turn from any direction:</strong> 90° clockwise<br>
+                        3. <strong>Left turn from any direction:</strong> 90° anticlockwise<br>
+                        4. <strong>Opposite direction:</strong> 180° turn
+                    </div>
+
+                    <div class="example-box">
+                        <strong>Example 1:</strong> A man walks 5 km North, then turns right and walks 3 km, then turns right again and walks 5 km. How far is he from the starting point?
+                    </div>
+                    <div class="solution-box">
+                        <strong>Solution:</strong><br>
+                        Start: (0, 0)<br>
+                        After 5 km North: (0, 5)<br>
+                        Right turn = East direction<br>
+                        After 3 km East: (3, 5)<br>
+                        Right turn = South direction<br>
+                        After 5 km South: (3, 0)<br>
+                        Distance from start = 3 km (horizontal distance)<br>
+                        <strong>Answer: 3 km East from starting point</strong>
+                    </div>
+
+                    <div class="example-box">
+                        <strong>Example 2:</strong> Ram walks 4 km towards North, turns left and walks 6 km, then turns left again and walks 4 km. How far and in which direction is he from starting point?
+                    </div>
+                    <div class="solution-box">
+                        <strong>Solution:</strong><br>
+                        Start: (0, 0)<br>
+                        After 4 km North: (0, 4)<br>
+                        Left turn from North = West<br>
+                        After 6 km West: (-6, 4)<br>
+                        Left turn from West = South<br>
+                        After 4 km South: (-6, 0)<br>
+                        Final position: 6 km West from start<br>
+                        <strong>Answer: 6 km West</strong>
+                    </div>
+
+                    <div class="tips-box">
+                        <strong>💡 Solving Tips:</strong><br>
+                        1. <strong>Draw diagram</strong> - Always sketch the path<br>
+                        2. <strong>Use coordinates</strong> - (x, y) system helps<br>
+                        3. <strong>Mark starting point</strong> as (0, 0)<br>
+                        4. <strong>Track direction after each turn</strong><br>
+                        5. <strong>For diagonal distance:</strong> Use √(x² + y²)<br>
+                        6. <strong>Clockwise:</strong> N→E→S→W→N (Right turns)<br>
+                        7. <strong>Anticlockwise:</strong> N→W→S→E→N (Left turns)
+                    </div>
+                </div>
+            </div>
+
+            <!-- TOPIC 5: ANALOGIES -->
+            <div class="topic-section">
+                <div class="topic-header">TOPIC 5: ANALOGIES (10 MCQs)</div>
+                <div class="topic-content">
+                    <h3>📚 Concept & Types:</h3>
+                    <p>Analogy ka matlab hai do cheezon ke beech relationship find karna aur wahi relationship dusre pair pe apply karna.</p>
+
+                    <h4>Types of Analogies:</h4>
+
+                    <h4>Type 1: Number Analogies</h4>
+                    <div class="example-box">
+                        <strong>Example 1:</strong> 4 : 16 :: 6 : ?
+                    </div>
+                    <div class="solution-box">
+                        <strong>Solution:</strong><br>
+                        Relationship: 4² = 16<br>
+                        Apply same: 6² = 36<br>
+                        <strong>Answer: 36</strong>
+                    </div>
+
+                    <div class="example-box">
+                        <strong>Example 2:</strong> 3 : 27 :: 4 : ?
+                    </div>
+                    <div class="solution-box">
+                        <strong>Solution:</strong><br>
+                        Relationship: 3³ = 27<br>
+                        Apply same: 4³ = 64<br>
+                        <strong>Answer: 64</strong>
+                    </div>
+
+                    <h4>Type 2: Letter Analogies</h4>
+                    <div class="example-box">
+                        <strong>Example:</strong> AB : CD :: EF : ?
+                    </div>
+                    <div class="solution-box">
+                        <strong>Solution:</strong><br>
+                        AB and CD are consecutive pairs (gap of 2)<br>
+                        EF ke baad: GH<br>
+                        <strong>Answer: GH</strong>
+                    </div>
+
+                    <h4>Type 3: Word Analogies (Most Common)</h4>
+                    
+                    <div class="formula-box">
+                        <strong>Common Relationships:</strong><br>
+                        1. <strong>Part-Whole:</strong> Page : Book :: Key : Keyboard<br>
+                        2. <strong>Type-Category:</strong> Rose : Flower :: Mango : Fruit<br>
+                        3. <strong>Tool-Function:</strong> Pen : Write :: Knife : Cut<br>
+                        4. <strong>Person-Profession:</strong> Teacher : School :: Doctor : Hospital<br>
+                        5. <strong>Animal-Home:</strong> Lion : Den :: Bird : Nest<br>
+                        6. <strong>Synonyms:</strong> Happy : Joyful :: Sad : Sorrowful<br>
+                        7. <strong>Antonyms:</strong> Hot : Cold :: Day : Night<br>
+                        8. <strong>Cause-Effect:</strong> Fire : Smoke :: Rain : Flood<br>
+                        9. <strong>Male-Female:</strong> Boy : Girl :: Man : Woman<br>
+                        10. <strong>Young-Old:</strong> Puppy : Dog :: Kitten : Cat
+                    </div>
+
+                    <div class="example-box">
+                        <strong>Example 1:</strong> Book : Pages :: Tree : ?
+                    </div>
+                    <div class="solution-box">
+                        <strong>Solution:</strong><br>
+                        Book is made of Pages<br>
+                        Tree is made of Branches/Leaves<br>
+                        <strong>Answer: Branches or Leaves</strong>
+                    </div>
+
+                    <div class="example-box">
+                        <strong>Example 2:</strong> Doctor : Hospital :: Teacher : ?
+                    </div>
+                    <div class="solution-box">
+                        <strong>Solution:</strong><br>
+                        Doctor works in Hospital<br>
+                        Teacher works in School<br>
+                        <strong>Answer: School</strong>
+                    </div>
+
+                    <div class="tips-box">
+                        <strong>💡 Solving Tips:</strong><br>
+                        1. <strong>Identify relationship</strong> between first two terms<br>
+                        2. <strong>Apply same relationship</strong> to third term<br>
+                        3. <strong>Check all options</strong> - Sometimes multiple seem correct<br>
+                        4. <strong>Common patterns:</strong> function, category, opposite, similar<br>
+                        5. <strong>Think logically</strong> - Not just word association
+                    </div>
+                </div>
+            </div>
+
+            <!-- TOPIC 6: CLASSIFICATION (ODD ONE OUT) -->
+            <div class="topic-section">
+                <div class="topic-header">TOPIC 6: CLASSIFICATION (10 MCQs)</div>
+                <div class="topic-content">
+                    <h3>📚 Concept:</h3>
+                    <p>Classification mein aapko group se alag (different) item find karna hota hai.</p>
+
+                    <h4>Types:</h4>
+
+                    <h4>Type 1: Number Classification</h4>
+                    <div class="example-box">
+                        <strong>Example 1:</strong> Find odd one out: 2, 4, 6, 9, 10
+                    </div>
+                    <div class="solution-box">
+                        <strong>Solution:</strong><br>
+                        2, 4, 6, 10 = Even numbers<br>
+                        9 = Odd number<br>
+                        <strong>Answer: 9</strong>
+                    </div>
+
+                    <div class="example-box">
+                        <strong>Example 2:</strong> Find odd one out: 3, 9, 15, 19, 21
+                    </div>
+                    <div class="solution-box">
+                        <strong>Solution:</strong><br>
+                        3, 9, 15, 21 are divisible by 3<br>
+                        19 is not divisible by 3<br>
+                        <strong>Answer: 19</strong>
+                    </div>
+
+                    <h4>Type 2: Letter Classification</h4>
+                    <div class="example-box">
+                        <strong>Example:</strong> Find odd one out: A, E, I, K, O
+                    </div>
+                    <div class="solution-box">
+                        <strong>Solution:</strong><br>
+                        A, E, I, O = Vowels<br>
+                        K = Consonant<br>
+                        <strong>Answer: K</strong>
+                    </div>
+
+                    <h4>Type 3: Word Classification</h4>
+                    <div class="example-box">
+                        <strong>Example 1:</strong> Find odd one out: Rose, Jasmine, Lotus, Tomato, Lily
+                    </div>
+                    <div class="solution-box">
+                        <strong>Solution:</strong><br>
+                        Rose, Jasmine, Lotus, Lily = Flowers<br>
+                        Tomato = Vegetable<br>
+                        <strong>Answer: Tomato</strong>
+                    </div>
+
+                    <div class="example-box">
+                        <strong>Example 2:</strong> Find odd one out: Mercury, Venus, Mars, Moon, Jupiter
+                    </div>
+                    <div class="solution-box">
+                        <strong>Solution:</strong><br>
+                        Mercury, Venus, Mars, Jupiter = Planets<br>
+                        Moon = Satellite<br>
+                        <strong>Answer: Moon</strong>
+                    </div>
+
+                    <div class="tips-box">
+                        <strong>💡 Solving Tips:</strong><br>
+                        1. <strong>Find common property</strong> in most items<br>
+                        2. <strong>Check which doesn't fit</strong> that property<br>
+                        3. <strong>Categories:</strong> even/odd, prime, vowel/consonant, type, function<br>
+                        4. <strong>Think of multiple angles</strong> - number property, category, usage<br>
+                        5. <strong>Most different one</strong> is usually the answer
+                    </div>
+                </div>
+            </div>
+
+            <!-- TOPIC 7: VENN DIAGRAMS -->
+            <div class="topic-section">
+                <div class="topic-header">TOPIC 7: VENN DIAGRAMS (8 MCQs)</div>
+                <div class="topic-content">
+                    <h3>📚 Concept:</h3>
+                    <p>Venn diagrams show relationships between different sets/groups.</p>
+
+                    <h4>Common Patterns:</h4>
+
+                    <div class="formula-box">
+                        <strong>3 Types of Relationships:</strong><br><br>
+                        <strong>1. Disjoint (Separate Circles):</strong><br>
+                        - No common elements<br>
+                        - Example: Men, Women<br>
+                        - Example: India, China<br><br>
+                        
+                        <strong>2. Overlapping (Intersecting Circles):</strong><br>
+                        - Some common elements<br>
+                        - Example: Teachers, Engineers (some can be both)<br>
+                        - Example: Students, Athletes (some students are athletes)<br><br>
+                        
+                        <strong>3. Subset (One inside another):</strong><br>
+                        - All elements of one set are in another<br>
+                        - Example: Dogs ⊂ Animals<br>
+                        - Example: Delhi ⊂ India
+                    </div>
+
+                    <div class="example-box">
+                        <strong>Example 1:</strong> Which diagram represents: Females, Mothers, Teachers?
+                    </div>
+                    <div class="solution-box">
+                        <strong>Solution:</strong><br>
+                        - All Mothers are Females (Mothers ⊂ Females)<br>
+                        - Some Teachers are Females<br>
+                        - Some Teachers can be Mothers<br>
+                        <strong>Answer: Two overlapping circles, one completely inside Female circle</strong>
+                    </div>
+
+                    <div class="example-box">
+                        <strong>Example 2:</strong> Which diagram represents: Books, Pens, Stationery?
+                    </div>
+                    <div class="solution-box">
+                        <strong>Solution:</strong><br>
+                        - Books ⊂ Stationery<br>
+                        - Pens ⊂ Stationery<br>
+                        - Books and Pens are separate<br>
+                        <strong>Answer: Two separate circles inside a larger circle</strong>
+                    </div>
+
+                    <div class="tips-box">
+                        <strong>💡 Solving Tips:</strong><br>
+                        1. <strong>Check if items can overlap</strong> - Can one person be both?<br>
+                        2. <strong>Check subset relations</strong> - Is one completely inside another?<br>
+                        3. <strong>Mutually exclusive</strong> = Separate circles<br>
+                        4. <strong>Common properties</strong> = Overlapping region<br>
+                        5. <strong>Draw mental picture</strong> before choosing answer
+                    </div>
+                </div>
+            </div>
+
+            <!-- TOPIC 8: INEQUALITIES -->
+            <div class="topic-section">
+                <div class="topic-header">TOPIC 8: INEQUALITIES (10 MCQs)</div>
+                <div class="topic-content">
+                    <h3>📚 Concept & Symbols:</h3>
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Symbol</th>
+                                <th>Meaning</th>
+                                <th>Example</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td><strong>></strong></td><td>Greater than</td><td>A > B (A is greater than B)</td></tr>
+                            <tr><td><strong><</strong></td><td>Less than</td><td>A < B (A is less than B)</td></tr>
+                            <tr><td><strong>≥</strong></td><td>Greater than or equal to</td><td>A ≥ B</td></tr>
+                            <tr><td><strong>≤</strong></td><td>Less than or equal to</td><td>A ≤ B</td></tr>
+                            <tr><td><strong>=</strong></td><td>Equal to</td><td>A = B</td></tr>
+                        </tbody>
+                    </table>
+
+                    <div class="formula-box">
+                        <strong>Important Rules:</strong><br>
+                        1. If A > B and B > C, then A > C<br>
+                        2. If A > B and B = C, then A > C<br>
+                        3. If A ≥ B and B > C, then A > C<br>
+                        4. If A < B and B < C, then A < C<br>
+                        5. <strong>Cannot combine:</strong> If A > B and C > D, we can't say anything about A and C
+                    </div>
+
+                    <div class="example-box">
+                        <strong>Example 1:</strong><br>
+                        Statements: A > B, B = C, C < D<br>
+                        Conclusions:<br>
+                        I) A > C<br>
+                        II) D > A
+                    </div>
+                    <div class="solution-box">
+                        <strong>Solution:</strong><br>
+                        Combine: A > B = C < D<br>
+                        Simplified: A > C < D<br><br>
+                        I) A > C → TRUE (A > B = C means A > C)<br>
+                        II) D > A → Cannot determine (we know A > C and C < D, but relationship between A and D is unclear)<br>
+                        <strong>Answer: Only conclusion I is true</strong>
+                    </div>
+
+                    <div class="example-box">
+                        <strong>Example 2:</strong><br>
+                        Statements: P ≥ Q, Q > R, R = S<br>
+                        Conclusions:<br>
+                        I) P > R<br>
+                        II) Q > S
+                    </div>
+                    <div class="solution-box">
+                        <strong>Solution:</strong><br>
+                        Combine: P ≥ Q > R = S<br><br>
+                        I) P > R → TRUE (P ≥ Q > R means P > R)<br>
+                        II) Q > S → TRUE (Q > R = S means Q > S)<br>
+                        <strong>Answer: Both conclusions are true</strong>
+                    </div>
+
+                    <div class="tips-box">
+                        <strong>💡 Solving Tips:</strong><br>
+                        1. <strong>Combine all statements</strong> into one chain<br>
+                        2. <strong>Draw a line</strong> with positions if helpful<br>
+                        3. <strong>Check each conclusion</strong> separately<br>
+                        4. <strong>≥ or ≤</strong> treat as > or < for combining<br>
+                        5. <strong>Cannot conclude</strong> if chain breaks
+                    </div>
+                </div>
+            </div>
+
+            <!-- TOPIC 9: SYLLOGISM -->
+            <div class="topic-section">
+                <div class="topic-header">TOPIC 9: STATEMENT-BASED QUESTIONS / SYLLOGISM (10 MCQs)</div>
+                <div class="topic-content">
+                    <h3>📚 Concept:</h3>
+                    <p>Syllogism mein statements diye hote hain (jo true mante hain) aur conclusions check karne hote hain ki wo logically follow karte hain ya nahi.</p>
+
+                    <div class="formula-box">
+                        <strong>Standard Statement Patterns:</strong><br>
+                        1. <strong>All A are B</strong> - Sabhi A, B hain<br>
+                        2. <strong>Some A are B</strong> - Kuch A, B hain<br>
+                        3. <strong>No A is B</strong> - Koi bhi A, B nahi hai<br>
+                        4. <strong>Some A are not B</strong> - Kuch A, B nahi hain
+                    </div>
+
+                    <div class="example-box">
+                        <strong>Example 1:</strong><br>
+                        Statements:<br>
+                        - All teachers are intelligent<br>
+                        - Some intelligent people are rich<br>
+                        Conclusions:<br>
+                        I) Some teachers are rich<br>
+                        II) All rich people are intelligent
+                    </div>
+                    <div class="solution-box">
+                        <strong>Solution:</strong><br>
+                        Draw Venn diagram:<br>
+                        - Teachers ⊂ Intelligent (all teachers inside intelligent circle)<br>
+                        - Some Intelligent overlap with Rich<br><br>
+                        I) Some teachers are rich → <strong>Possible but NOT definite</strong><br>
+                        II) All rich people are intelligent → <strong>FALSE (only some intelligent are rich given)</strong><br>
+                        <strong>Answer: Neither conclusion follows definitely</strong>
+                    </div>
+
+                    <div class="example-box">
+                        <strong>Example 2:</strong><br>
+                        Statements:<br>
+                        - All books are papers<br>
+                        - All papers are white<br>
+                        Conclusions:<br>
+                        I) All books are white<br>
+                        II) Some white things are books
+                    </div>
+                    <div class="solution-box">
+                        <strong>Solution:</strong><br>
+                        All Books ⊂ Papers ⊂ White<br>
+                        Therefore: All Books ⊂ White<br><br>
+                        I) All books are white → <strong>TRUE</strong><br>
+                        II) Some white things are books → <strong>TRUE</strong><br>
+                        <strong>Answer: Both conclusions follow</strong>
+                    </div>
+
+                    <div class="tips-box">
+                        <strong>💡 Solving Tips:</strong><br>
+                        1. <strong>Always draw Venn diagrams</strong><br>
+                        2. <strong>Statements are 100% true</strong> (given)<br>
+                        3. <strong>Conclusion must be 100% true</strong> to be correct<br>
+                        4. <strong>"Possible" ≠ "Definite"</strong><br>
+                        5. <strong>Don't use real-world knowledge</strong> - only given statements<br>
+                        6. <strong>Check all possibilities</strong> before concluding
+                    </div>
+                </div>
+            </div>
+
+            <!-- TOPIC 10: DATA SUFFICIENCY -->
+            <div class="topic-section">
+                <div class="topic-header">TOPIC 10: DATA SUFFICIENCY (10 MCQs)</div>
+                <div class="topic-content">
+                    <h3>📚 Concept:</h3>
+                    <p>Data Sufficiency mein check karna hota hai ki given information se question ka answer nikala ja sakta hai ya nahi.</p>
+
+                    <div class="formula-box">
+                        <strong>Standard Answer Options:</strong><br>
+                        (a) Statement 1 alone is sufficient<br>
+                        (b) Statement 2 alone is sufficient<br>
+                        (c) Both statements together are sufficient but neither alone<br>
+                        (d) Either statement 1 alone OR statement 2 alone is sufficient<br>
+                        (e) Both statements together are NOT sufficient
+                    </div>
+
+                    <div class="example-box">
+                        <strong>Example 1:</strong><br>
+                        Question: What is Ram's age?<br>
+                        Statement 1: Ram is 10 years older than Shyam<br>
+                        Statement 2: Shyam is 20 years old
+                    </div>
+                    <div class="solution-box">
+                        <strong>Solution:</strong><br>
+                        Statement 1 alone: NOT sufficient (Shyam's age unknown)<br>
+                        Statement 2 alone: NOT sufficient (no relation to Ram)<br>
+                        Both together: Ram = 20 + 10 = 30 → SUFFICIENT<br>
+                        <strong>Answer: (c) Both statements together are sufficient</strong>
+                    </div>
+
+                    <div class="example-box">
+                        <strong>Example 2:</strong><br>
+                        Question: What is the area of a rectangle?<br>
+                        Statement 1: Length is 10 cm<br>
+                        Statement 2: Breadth is 5 cm
+                    </div>
+                    <div class="solution-box">
+                        <strong>Solution:</strong><br>
+                        Statement 1 alone: NOT sufficient (need breadth)<br>
+                        Statement 2 alone: NOT sufficient (need length)<br>
+                        Both together: Area = 10 × 5 = 50 cm² → SUFFICIENT<br>
+                        <strong>Answer: (c) Both statements together are sufficient</strong>
+                    </div>
+
+                    <div class="tips-box">
+                        <strong>💡 Solving Tips:</strong><br>
+                        1. <strong>Check each statement independently first</strong><br>
+                        2. <strong>Then check combination</strong><br>
+                        3. <strong>Don't assume extra information</strong><br>
+                        4. <strong>Sufficient = Can find exact answer</strong><br>
+                        5. <strong>Not sufficient = Cannot find exact answer</strong>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TOPIC 11: PUZZLES & SEATING ARRANGEMENT -->
+            <div class="topic-section">
+                <div class="topic-header">TOPIC 11: PUZZLES & SEATING ARRANGEMENT (10 MCQs)</div>
+                <div class="topic-content">
+                    <h3>📚 Concept:</h3>
+                    <p>Seating arrangement mein logon ko given conditions ke according arrange karna hota hai.</p>
+
+                    <h4>Types:</h4>
+                    <ul>
+                        <li><strong>Linear Seating:</strong> Straight line mein (row)</li>
+                        <li><strong>Circular Seating:</strong> Round table ke around</li>
+                    </ul>
+
+                    <div class="example-box">
+                        <strong>Example (Linear):</strong><br>
+                        Five people A, B, C, D, E are sitting in a row:<br>
+                        - A is to the left of B<br>
+                        - C is to the right of B<br>
+                        - D is between A and B<br>
+                        - E is at one end<br>
+                        Who is in the middle?
+                    </div>
+                    <div class="solution-box">
+                        <strong>Solution:</strong><br>
+                        From conditions:<br>
+                        - E is at end<br>
+                        - A ... D ... B ... C arrangement<br>
+                        - E can be at left: E - A - D - B - C<br>
+                        <strong>Answer: D is in the middle</strong>
+                    </div>
+
+                    <div class="tips-box">
+                        <strong>💡 Solving Tips:</strong><br>
+                        1. <strong>Draw diagram</strong> - Visual helps a lot<br>
+                        2. <strong>Start with definite information</strong> (like "at end")<br>
+                        3. <strong>Build step by step</strong><br>
+                        4. <strong>For circular:</strong> No fixed left/right, only relative positions<br>
+                        5. <strong>Mark all conditions</strong> before solving
+                    </div>
+                </div>
+            </div>
+
+            <!-- TOPIC 12: ASSERTION AND REASON -->
+            <div class="topic-section">
+                <div class="topic-header">TOPIC 12: ASSERTION AND REASON (10 MCQs)</div>
+                <div class="topic-content">
+                    <h3>📚 Concept:</h3>
+                    <p>Two statements diye jate hain - Assertion (A) aur Reason (R). Aapko check karna hai ki dono sahi hain ya nahi, aur agar sahi hain to Reason, Assertion ki correct explanation hai ya nahi.</p>
+
+                    <div class="formula-box">
+                        <strong>Standard Answer Options:</strong><br>
+                        (a) Both A and R are true, and R is the correct explanation of A<br>
+                        (b) Both A and R are true, but R is NOT the correct explanation of A<br>
+                        (c) A is true, but R is false<br>
+                        (d) A is false, but R is true<br>
+                        (e) Both A and R are false
+                    </div>
+
+                    <div class="example-box">
+                        <strong>Example 1:</strong><br>
+                        Assertion (A): Water boils at 100°C<br>
+                        Reason (R): At boiling point, vapor pressure equals atmospheric pressure
+                    </div>
+                    <div class="solution-box">
+                        <strong>Solution:</strong><br>
+                        A is TRUE - Water does boil at 100°C (at sea level)<br>
+                        R is TRUE - This is the scientific reason<br>
+                        R correctly explains A<br>
+                        <strong>Answer: (a) Both true, R is correct explanation of A</strong>
+                    </div>
+
+                    <div class="example-box">
+                        <strong>Example 2:</strong><br>
+                        Assertion (A): Delhi is the capital of India<br>
+                        Reason (R): Mumbai is a coastal city
+                    </div>
+                    <div class="solution-box">
+                        <strong>Solution:</strong><br>
+                        A is TRUE - Delhi is capital<br>
+                        R is TRUE - Mumbai is coastal<br>
+                        But R does NOT explain A (no connection)<br>
+                        <strong>Answer: (b) Both true, but R is NOT explanation of A</strong>
+                    </div>
+
+                    <div class="tips-box">
+                        <strong>💡 Solving Tips:</strong><br>
+                        1. <strong>Check A first</strong> - Is it true or false?<br>
+                        2. <strong>Check R</strong> - Is it true or false?<br>
+                        3. <strong>If both true,</strong> check if R explains A<br>
+                        4. <strong>Connection matters</strong> - R should be reason for A<br>
+                        5. <strong>Both can be true</strong> but unrelated
+                    </div>
+                </div>
+            </div>
+
+
+            
+
+            <button class="print-btn" onclick="window.print()">🖨️ Print Study Material</button>
+        </div>
+
+  
